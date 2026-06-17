@@ -18,7 +18,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: "https://smartexpensetrackernew.netlify.app/",
+    origin: "https://smartexpensetrackernew.netlify.app",
     credentials: true,
   })
 );
