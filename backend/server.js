@@ -38,6 +38,10 @@ const startServer = async () => {
     await connectDB();
     console.log("MongoDB Connected");
 
+    app.get("/", (req, res) => {
+  res.send("Smart Expense Tracker API Running");
+});
+
     app.listen(PORT, () => {
       console.log(`Server running on ${PORT}`);
     });
