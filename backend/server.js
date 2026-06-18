@@ -1,6 +1,12 @@
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
+import authRoutes from "./routes/authRoutes.js";
+import userRoutes from "./routes/userRoutes.js";
+import expenseRoutes from "./routes/expenseRoutes.js";
+import runwayRoutes from "./routes/runwayRoutes.js";
+import groupRoutes from "./routes/groupRoutes.js";
+import groupExpenseRoutes from "./routes/groupExpenseRoutes.js";
 
 import connectDB from "./config/db.js";
 
